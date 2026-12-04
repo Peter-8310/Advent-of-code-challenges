@@ -7,7 +7,10 @@ authors = [
     { name = "Peter-8310", email = "buihoanghai0803@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+]
 
 [project.scripts]
 winter-challenges = "winter_challenges:main"
